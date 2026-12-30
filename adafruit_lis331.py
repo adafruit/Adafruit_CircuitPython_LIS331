@@ -188,7 +188,7 @@ Frequency.add_values(
         ("FREQ_37_HZ", 0, 37, None),
         ("FREQ_74_HZ", 1, 74, None),
         ("FREQ_292_HZ", 2, 292, None),
-        ("FREQ_780_HZ", 4, 37, None),
+        ("FREQ_780_HZ", 3, 780, None),
     )
 )
 
